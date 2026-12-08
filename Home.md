@@ -26,7 +26,7 @@ Las reglas se aplican en el orden de la tabla (la primera que se cumple). El res
 
 - [README](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3#readme): compilación, ejecución, estructura y decisiones de diseño.
 - [Enunciado (PDF)](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/blob/main/docs/T2_ESP_2026-27v1.1.pdf)
-- Diseño de los casos de prueba (paso 2, PDF): _pendiente de Óscar y Carla_ (`ISO2-2026-GrupoC05-Testing-P3.pdf`)
+- Diseño de los casos de prueba (paso 2, PDF, Óscar y Carla): [ISO2-2026-GrupoC05-Testing-P3.pdf](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/wiki/ISO2-2026-GrupoC05-Testing-P3.pdf)
 - [Informes de pruebas](Informes-de-pruebas)
 - Versión publicada: [`v1.0.0`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/releases/tag/v1.0.0)
 
