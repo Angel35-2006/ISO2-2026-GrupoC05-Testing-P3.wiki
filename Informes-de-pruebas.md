@@ -55,6 +55,10 @@ Informe generado en `target/site/jacoco/index.html` (`target/site/jacoco/jacoco.
 | `Main` | 0,00 % (0/23) | — (0/0) | 0,00 % (0/5) | 0,00 % (0/1) | 0,00 % (0/1) |
 | **Total del proyecto** | **94,92 %** (430/453) | **96,55 %** (56/58) | **95,28 %** (101/106) | **94,12 %** (48/51) | **95,45 %** (21/22) |
 
+Imagen del archivo html generado automaticamente por JaCoCo en el que aparece el mismo nivel de cobertura que tenemos en la tabla de arriba
+<img width="1237" height="247" alt="image" src="https://github.com/user-attachments/assets/070a402f-2a5a-4846-841c-3b3b9178b019" />
+
+
 ### Conclusiones de cobertura
 - Se supera ampliamente el umbral mínimo del **80 %** exigido en el enunciado (`94,92 %` de instrucciones y `96,55 %` de ramas en todo el proyecto).
 - Los métodos críticos (`ServicioRiego.determinarAccionRiego` y el constructor de `EstadoInvernadero`) alcanzan un **100 % de cobertura** en instrucciones, ramas y líneas.
