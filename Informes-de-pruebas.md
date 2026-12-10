@@ -1,49 +1,63 @@
-# Informe de Testing — Problema 3 (Control de Riego en Invernaderos)
+# Informes de pruebas — Problema 3 (Control de riego en invernaderos)
 
-- **Repositorio:** `ISO2-2026-GrupoC05-Testing-P3`
-- **Rama de pruebas:** `hotfix/Parte3-Implementacion_del_testing`
-- **Reparto de trabajo (Grupo C05):**
-  - **Paso 1 (Implementación del programa):** Pareja 3 — Ángel y Diego
-  - **Paso 2 (Diseño de casos de prueba):** Pareja 1 — Óscar y Carla
-  - **Paso 3 (Implementación de pruebas JUnit y cobertura):** Pareja 2 — Pablo Menchén y Pablo Santillana
+- **Paso 3 (implementación de las pruebas):** Pareja 2 — Pablo Menchén y Pablo Santillana.
+- **Diseño de los casos (paso 2):** Pareja 1 — Óscar y Carla: [`ISO2-2026-GrupoC05-Testing-P3.pdf`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/wiki/ISO2-2026-GrupoC05-Testing-P3.pdf).
+- **Paso 1 (implementación del programa):** Pareja 3 — Diego y Ángel.
+- **Rama de pruebas:** `hotfix/Parte3-Implementacion_del_testing`, creada desde `main`. Integrada en `main` (PR [#6](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/6)) y llevada a `develop` (PR [#7](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/7)), como en git flow.
 
 ---
 
-## 1. Clases de prueba implementadas (JUnit 5)
+## 1. Resumen
 
-Las pruebas se encuentran en `src/test/java/es/uclm/esi/iso2/testing/p3/`:
+| | Resultado |
+|---|---|
+| Pruebas ejecutadas (Surefire) | **240** |
+| Fallos / errores / omitidas | **0 / 0 / 0** |
+| Cobertura de instrucciones (JaCoCo) | **94,92 %** (430/453) |
+| Cobertura de ramas | **96,55 %** (56/58) |
+| Cobertura de líneas | **95,28 %** (101/106) — mínimo exigido: 80 % |
+| Cobertura de métodos | **95,45 %** (21/22) |
 
-| Clase de test | Criterio / Apartado | Casos | Descripción |
-|---|---|---:|---|
-| `EachUseTest` | Apartado 6 — *Each Use* | 21 | Casos `EU-01` a `EU-21` (11 inválidos de validación en constructor y 10 válidos). |
-| `PairwiseTest` | Apartado 7 y Anexo A — *Pairwise* | 171 | Casos `PW-001` a `PW-171` (160 combinaciones válidas y 11 inválidas de uno en uno). |
-| `DecisionCoverageTest` | Apartado 8 — Cobertura de decisiones | 12 | Casos `DC-01` a `DC-12` (incluye `CA-01` para estado nulo). |
-| `McdcCoverageTest` | Apartado 9 — Cobertura MC/DC | 28 | Tablas MC/DC (`9.1`–`9.6`) y decisiones de una condición (`9.7`). |
-| `UiAndDomainTest` | Pruebas complementarias UI y dominio | 8 | Pruebas de `AccionRiego`, `Consola` y `AplicacionRiego` mediante flujos simulados. |
-| **Total** | | **240** | |
+Los métodos críticos (`ServicioRiego#determinarAccionRiego` y el constructor de `EstadoInvernadero`) tienen el 100 % de instrucciones, ramas y líneas.
 
----
+## 2. Cómo reproducirlo
 
-## 2. Resultados de ejecución (Maven Surefire)
+```bash
+mvn clean test   # ejecuta las pruebas y genera el informe de JaCoCo (fase test)
+```
+
+- Surefire: `target/surefire-reports/`.
+- JaCoCo: `target/site/jacoco/index.html` (y `target/site/jacoco/jacoco.csv`).
+
+## 3. Clases de prueba implementadas (JUnit 5)
+
+Las pruebas están en `src/test/java/es/uclm/esi/iso2/testing/p3/`:
+
+| Clase de prueba | Criterio / apartado del paso 2 | Casos |
+|---|---|---:|
+| `EachUseTest` | Apartado 6 — *Each Use*: `EU-01` a `EU-21` (11 inválidos de validación en el constructor y 10 válidos) | 21 |
+| `PairwiseTest` | Apartado 7 y anexo A — *Pairwise*: `PW-001` a `PW-171` (160 combinaciones válidas y 11 inválidas de una en una) | 171 |
+| `DecisionCoverageTest` | Apartado 8 — Cobertura de decisiones: `DC-01` a `DC-12` (incluye `CA-01` para estado nulo) | 12 |
+| `McdcCoverageTest` | Apartado 9 — Cobertura MC/DC: tablas 9.1 a 9.6 y decisiones de una condición (9.7) | 28 |
+| `UiAndDomainTest` | Pruebas complementarias de `AccionRiego`, `Consola` y `AplicacionRiego` con flujos simulados | 8 |
+| **Total** | | **240** |
+
+## 4. Resultados de ejecución (Maven Surefire)
 
 Comando ejecutado: `mvn test`
 
-| Suite (`es.uclm.esi.iso2.testing.p3.*`) | Tests ejecutados | Fallos | Errores | Omitidos |
+| Suite (`es.uclm.esi.iso2.testing.p3.*`) | Pruebas | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|
-| `DecisionCoverageTest` | 12 | 0 | 0 | 0 |
 | `EachUseTest` | 21 | 0 | 0 | 0 |
-| `McdcCoverageTest` | 28 | 0 | 0 | 0 |
 | `PairwiseTest` | 171 | 0 | 0 | 0 |
+| `DecisionCoverageTest` | 12 | 0 | 0 | 0 |
+| `McdcCoverageTest` | 28 | 0 | 0 | 0 |
 | `UiAndDomainTest` | 8 | 0 | 0 | 0 |
 | **Total** | **240** | **0** | **0** | **0** |
 
 **Resultado:** `BUILD SUCCESS` (100 % de pruebas superadas).
 
----
-
-## 3. Resultados de cobertura (JaCoCo 0.8.11)
-
-Informe generado en `target/site/jacoco/index.html` (`target/site/jacoco/jacoco.csv`):
+## 5. Resultados de cobertura (JaCoCo 0.8.11)
 
 | Clase | Instrucciones | Ramas | Líneas | Complejidad | Métodos |
 |---|---:|---:|---:|---:|---:|
@@ -55,11 +69,18 @@ Informe generado en `target/site/jacoco/index.html` (`target/site/jacoco/jacoco.
 | `Main` | 0,00 % (0/23) | — (0/0) | 0,00 % (0/5) | 0,00 % (0/1) | 0,00 % (0/1) |
 | **Total del proyecto** | **94,92 %** (430/453) | **96,55 %** (56/58) | **95,28 %** (101/106) | **94,12 %** (48/51) | **95,45 %** (21/22) |
 
-Imagen del archivo html generado automaticamente por JaCoCo en el que aparece el mismo nivel de cobertura que tenemos en la tabla de arriba
-<img width="1237" height="247" alt="image" src="https://github.com/user-attachments/assets/070a402f-2a5a-4846-841c-3b3b9178b019" />
+Captura del informe HTML generado por JaCoCo, con los mismos valores que la tabla:
 
+<img width="1237" height="247" alt="Informe de JaCoCo del P3" src="https://github.com/user-attachments/assets/070a402f-2a5a-4846-841c-3b3b9178b019" />
 
 ### Conclusiones de cobertura
-- Se supera ampliamente el umbral mínimo del **80 %** exigido en el enunciado (`94,92 %` de instrucciones y `96,55 %` de ramas en todo el proyecto).
-- Los métodos críticos (`ServicioRiego.determinarAccionRiego` y el constructor de `EstadoInvernadero`) alcanzan un **100 % de cobertura** en instrucciones, ramas y líneas.
-- La única clase sin cubrir es `Main` (punto de entrada que únicamente conecta `System.in` y `System.out` con `AplicacionRiego`).
+
+- Se supera ampliamente el umbral mínimo del **80 %** exigido en el enunciado (94,92 % de instrucciones y 96,55 % de ramas en todo el proyecto).
+- Los métodos críticos (`ServicioRiego#determinarAccionRiego` y el constructor de `EstadoInvernadero`) alcanzan un **100 %** de cobertura de instrucciones, ramas y líneas.
+- La única clase sin cubrir es `Main`, el punto de entrada que solo conecta `System.in` y `System.out` con `AplicacionRiego`.
+
+## 6. Decisiones tomadas en el paso 3
+
+1. **Rama `hotfix/Parte3-Implementacion_del_testing` desde `main`**, como pide el enunciado, integrada después en `main` y en `develop`.
+2. **Una clase de prueba por criterio del paso 2** (Each Use, pairwise, decisiones y MC/DC), Los casos Each Use, pairwise y de decisiones llevan el identificador del PDF (`EU-…`, `PW-…`, `DC-…`) en los datos de la prueba.
+3. **Pruebas complementarias de la consola** (`UiAndDomainTest`) con flujos de entrada y salida simulados, para cubrir también la interfaz de usuario.
