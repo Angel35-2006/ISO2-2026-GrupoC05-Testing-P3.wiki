@@ -23,15 +23,16 @@ Los métodos críticos (`ServicioRiego#determinarAccionRiego` y el constructor d
 ## 2. Cómo reproducirlo
 
 ```bash
-mvn clean verify   # ejecuta las pruebas y genera el informe de JaCoCo (fase test)
+mvn clean verify   # ejecuta las pruebas (Surefire), genera el informe de JaCoCo (fase test) y verifica el umbral del 80 % (fase verify)
 ```
 
 - Surefire: `target/surefire-reports/`.
 - JaCoCo: `target/site/jacoco/index.html` (y `target/site/jacoco/jacoco.csv`).
 
+
 ### 2.1. Evidencias de ejecución de pruebas
 - **Fecha de ejecución:** 13/12/2026 (20:17)
-- **Commit:** `<hash-del-commit>` (etiqueta `v1.0.1` en `main`)
+- **Commit:** [`6cb9312`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/commit/6cb931201faa2c52aaf92c4c62f80f1bcd7c9bf3) (etiqueta `v1.0.1` en `main`)
 - **Comando ejecutado:** `mvn clean verify`
 
 A continuación se expone con más detalle cada parte.
