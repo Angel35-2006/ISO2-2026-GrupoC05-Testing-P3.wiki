@@ -24,6 +24,7 @@ Los métodos críticos (`ServicioRiego#determinarAccionRiego` y el constructor d
 
 ```bash
 mvn clean verify   # ejecuta las pruebas (Surefire), genera el informe de JaCoCo (fase test) y verifica el umbral del 80 % (fase verify)
+mvn site           # ejecuta las pruebas y genera informes html tanto de JaCoCo como de Surefire
 ```
 
 - Surefire: `target/surefire-reports/`.
