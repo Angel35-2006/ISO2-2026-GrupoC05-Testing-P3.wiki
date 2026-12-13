@@ -58,6 +58,13 @@ Comando ejecutado: `mvn test`
 **Resultado:** `BUILD SUCCESS` (100 % de pruebas superadas).
 
 Captura del informe HTML generado por Surefire, con los mismos valores que la tabla:
+### Evidencias de ejecución de pruebas
+- **Fecha de ejecución:** 13/12/2026 (20:10)
+- **Commit:** `8f3c21a` (etiqueta `v1.0.1` en `main`)
+- **Comando ejecutado:** `mvn clean verify`
+- **Resultado Surefire:** 240 tests ejecutados, 0 fallidos, 0 errores
+- **Cobertura de líneas (JaCoCo):** 96%
+
 <img width="1203" height="352" alt="image" src="https://github.com/user-attachments/assets/a630b0a0-de85-4855-b195-d2f85314c0c2" />
 
 
