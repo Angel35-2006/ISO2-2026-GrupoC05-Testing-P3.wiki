@@ -57,6 +57,11 @@ Comando ejecutado: `mvn test`
 
 **Resultado:** `BUILD SUCCESS` (100 % de pruebas superadas).
 
+Captura del informe HTML generado por Surefire, con los mismos valores que la tabla:
+<img width="1203" height="352" alt="image" src="https://github.com/user-attachments/assets/a630b0a0-de85-4855-b195-d2f85314c0c2" />
+
+
+
 ## 5. Resultados de cobertura (JaCoCo 0.8.11)
 
 | Clase | Instrucciones | Ramas | Líneas | Complejidad | Métodos |
