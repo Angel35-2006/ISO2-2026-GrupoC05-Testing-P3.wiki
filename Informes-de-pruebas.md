@@ -29,11 +29,11 @@ mvn clean verify   # ejecuta las pruebas y genera el informe de JaCoCo (fase tes
 - Surefire: `target/surefire-reports/`.
 - JaCoCo: `target/site/jacoco/index.html` (y `target/site/jacoco/jacoco.csv`).
 
-### Evidencias de ejecución de pruebas
-- **Fecha de ejecución:** 13/12/2026 (20:10)
-- **Commit:** `8f3c21a` (etiqueta `v1.0.1` en `main`)
-- **Resultado Surefire:** 240 tests ejecutados, 0 fallidos, 0 errores
-- **Cobertura de líneas (JaCoCo):** 96%
+### 2.1. Evidencias de ejecución de pruebas
+- **Fecha de ejecución:** 13/12/2026 (20:17)
+- **Commit:** `<hash-del-commit>` (etiqueta `v1.0.1` en `main`)
+- **Comando ejecutado:** `mvn clean verify`
+
 A continuación se expone con más detalle cada parte.
 
 ## 3. Clases de prueba implementadas (JUnit 5)
@@ -97,3 +97,4 @@ Captura del informe HTML generado por JaCoCo, con los mismos valores que la tabl
 1. **Rama `hotfix/Parte3-Implementacion_del_testing` desde `main`**, como pide el enunciado, integrada después en `main` y en `develop`.
 2. **Una clase de prueba por criterio del paso 2** (Each Use, pairwise, decisiones y MC/DC), Los casos Each Use, pairwise y de decisiones llevan el identificador del PDF (`EU-…`, `PW-…`, `DC-…`) en los datos de la prueba.
 3. **Pruebas complementarias de la consola** (`UiAndDomainTest`) con flujos de entrada y salida simulados, para cubrir también la interfaz de usuario.
+4. Se añadió la ejecución check de JaCoCo (umbral mínimo 0.80 de cobertura de líneas en fase verify) al `pom.xml` mediante el hotfix `v1.0.1`.
