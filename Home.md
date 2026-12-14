@@ -28,7 +28,7 @@ Las reglas se aplican en el orden de la tabla (la primera que se cumple). El res
 |------|------------|--------|
 | 1 | Código Maven en `develop` → `main` (PR [#1](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/1) y [#2](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/2)), versión [`v1.0.0`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/releases/tag/v1.0.0) | ✅ Hecho |
 | 2 | [`ISO2-2026-GrupoC05-Testing-P3.pdf`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/wiki/ISO2-2026-GrupoC05-Testing-P3.pdf) | ✅ Hecho |
-| 3 | Rama `hotfix/Parte3-Implementacion_del_testing`: 240 pruebas, 0 fallos ([Informes de pruebas](Informes-de-pruebas)). Integrada en `main` (PR [#6](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/6)) y en `develop` (PR [#7](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/7)) | ✅ Hecho |
+| 3 | Rama `hotfix/Parte3-Implementacion_del_testing`: 240 pruebas, 0 fallos ([Informes de pruebas](Informes-de-pruebas)). Integrada en `main` (PR [#6](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/6)) y en `develop` (PR [#7](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/7)). Después, rama `hotfix/1.0.1` (regla de cobertura mínima del 80 % en el `pom.xml` y versión 1.0.1), integrada en `main` (PR [#8](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/8)) y en `develop` (PR [#9](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/pull/9)), versión [`v1.0.1`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/releases/tag/v1.0.1) | ✅ Hecho |
 
 ## Enlaces
 
@@ -40,9 +40,10 @@ Las reglas se aplican en el orden de la tabla (la primera que se cumple). El res
 
 ## Ramas y versiones
 
-- `main`: versiones publicadas. Versión **1.0.0** (`pom.xml` en `1.0.0`, etiqueta y release [`v1.0.0`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/releases/tag/v1.0.0)).
+- `main`: versiones publicadas. Versión actual **1.0.1** (`pom.xml` en `1.0.1`, etiqueta y release [`v1.0.1`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/releases/tag/v1.0.1)). La versión anterior, la del paso 1, es la [`v1.0.0`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/releases/tag/v1.0.0).
 - `develop`: integración del código. Tiene el mismo contenido que `main`.
 - `hotfix/Parte3-Implementacion_del_testing`: pruebas del paso 3. Sale de `main` y se integra en `main` y en `develop` (git flow).
+- `hotfix/1.0.1`: añade la regla de cobertura mínima del 80 % de JaCoCo y sube la versión a 1.0.1. Se integra en `main` y en `develop` (git flow).
 
 ## Qué hay que probar
 
