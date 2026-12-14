@@ -20,7 +20,7 @@
 
 Los métodos críticos (`ServicioRiego#determinarAccionRiego` y el constructor de `EstadoInvernadero`) tienen el 100 % de instrucciones, ramas y líneas.
 
-> **Nota sobre la variabilidad de los resultados:** Al volver a ejecutar `mvn clean verify` en distintos equipos o entornos, los porcentajes de cobertura pueden variar ligeramente (por ejemplo, oscilar entre un **94 %** y un **96 %** en cobertura de líneas). Esto se debe a que JaCoCo mide la cobertura sobre el *bytecode* compilado —que varía sutilmente según la versión exacta del JDK utilizada— y a que, al ser un proyecto compacto (~106 líneas ejecutables), una variación de apenas 1 o 2 líneas desplaza el porcentaje en torno a un 1 %. En cualquier caso, todas las ejecuciones superan con holgura el umbral mínimo exigido del **80 %**.
+> **Nota sobre la variabilidad de los resultados:** Al volver a ejecutar `mvn clean verify` en distintos equipos o entornos, los porcentajes de cobertura pueden variar ligeramente (por ejemplo, oscilar entre un **94 %** y un **96 %** en cobertura de líneas). Esto se debe a que JaCoCo mide la cobertura sobre el *bytecode* compilado —que varía sutilmente según la versión exacta del JDK utilizada— y a que, al ser un proyecto compacto (~106 líneas ejecutables), una variación de apenas 1 o 2 líneas desplaza el porcentaje en torno a un 1 %. 
 
 ## 2. Cómo reproducirlo
 
