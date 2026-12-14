@@ -33,7 +33,7 @@ mvn site           # ejecuta las pruebas y genera informes html tanto de JaCoCo 
 
 ### 2.1. Evidencias de ejecución de pruebas
 - **Fecha de ejecución:** 13/12/2026 (20:17)
-- **Commit:** [`6cb9312`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/commit/6cb931201faa2c52aaf92c4c62f80f1bcd7c9bf3) (etiqueta `v1.0.1` en `main`)
+- **Commit:** [`64df9cc`](https://github.com/Angel35-2006/ISO2-2026-GrupoC05-Testing-P3/commit/64df9cc0ab1f386ec859d3632e05e88b1426b442) (etiqueta `v1.0.1` en `main`)
 - **Comando ejecutado:** `mvn clean verify`
 
 A continuación se expone con más detalle cada parte.
