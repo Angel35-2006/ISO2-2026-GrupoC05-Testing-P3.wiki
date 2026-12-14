@@ -53,7 +53,7 @@ Las pruebas están en `src/test/java/es/uclm/esi/iso2/testing/p3/`:
 
 ## 4. Resultados de ejecución (Maven Surefire)
 
-Comando ejecutado: `mvn test`
+Comando ejecutado: `mvn clean verify`
 
 | Suite (`es.uclm.esi.iso2.testing.p3.*`) | Pruebas | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|
